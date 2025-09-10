@@ -1,10 +1,10 @@
 import React from "react"
-import "./app.css"
-import  DigitalClock from "./digital-clock/index.jsx"
+
+import  Stopwatch from "./stopwatch/index.jsx"
 function App(){
   return (
     <div>
-     <DigitalClock/>
+     <Stopwatch/>
     </div>
   )
 }
